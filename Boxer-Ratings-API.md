@@ -7,4 +7,5 @@
 * Implement scheduled back end processing.
 * Add caching for config and overall ratings.
 * Create documentation for production environment.
+* Add proper application level logging.
 * Test in mobile devices.
